@@ -1,0 +1,13 @@
+Model,Source,Accuracy,Precision,Recall,F1,Setup
+Logistic Regression,This project,0.8768,0.9114,0.878,0.8944,85/15 split (138 test patients)
+Logistic Regression,Qumsiyeh et al. 2026 (BECB),0.884,0.876,0.922,0.898,70/30 stratified; zeros -> train-fold median
+Logistic Regression,Saeed 2025 (preprint),0.842,0.895,0.839,0.866,80/20; cholesterol zeros -> median
+SVM,This project,0.8986,0.9146,0.9146,0.9146,85/15 split (138 test patients)
+SVM,Cheng 2026 (Atlantis Press),0.891,0.866,0.951,0.907,80/20 stratified
+SVM,Saeed 2025 (preprint),0.864,0.907,0.866,0.886,80/20; cholesterol zeros -> median
+Random Forest,This project,0.8913,0.9136,0.9024,0.908,85/15 split (138 test patients)
+Random Forest,Qumsiyeh et al. 2026 (BECB),0.902,0.894,0.935,0.914,70/30 stratified; zeros -> train-fold median
+Random Forest,Saeed 2025 (preprint),0.875,0.916,0.875,0.895,80/20; cholesterol zeros -> median
+Neural Network,This project,0.8841,0.9024,0.9024,0.9024,85/15 split (138 test patients)
+Neural Network,Cheng 2026 (Atlantis Press),0.864,0.835,0.912,0.885,80/20 stratified; MLP
+Neural Network,MDPI Life 2025,0.85,,0.95,0.86,"80/20; outliers removed, oversampled; MLP"
